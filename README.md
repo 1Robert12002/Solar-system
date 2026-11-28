@@ -2,7 +2,7 @@
 
 A real-time 3D model of the solar system that runs in the browser. It is a single HTML page built on three.js, with real NASA maps, physically based atmospheres and a ship you can fly between the planets.
 
-**Live demo:** https://1robert12002.github.io/solar-system/ (once GitHub Pages is enabled)
+**Live demo:** https://1robert12002.github.io/Solar-system/ (once GitHub Pages is enabled)
 
 ## Features
 
@@ -33,8 +33,8 @@ A real-time 3D model of the solar system that runs in the browser. It is a singl
 The page loads its textures with `fetch`, so open it through a local web server rather than by double-clicking the file:
 
 ```sh
-git clone https://github.com/1Robert12002/solar-system.git
-cd solar-system
+git clone https://github.com/1Robert12002/Solar-system.git
+cd Solar-system
 python3 -m http.server 8000
 ```
 
